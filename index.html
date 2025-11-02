@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./public/images/favicon-32x32.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./src/style.css">
+  <title>single-price-grid-component</title>
+</head>
+
+<body>
+  <main class="min-h-screen w-full flex items-center justify-center bg-teal-100">
+    <!-- Article starts here -->
+    <article class="container w-[83%] max-w-[635px] felx flex-col rounded-xl overflow-hidden shadow-2xl">
+      <!-- Header starts here -->
+      <header class="header bg-white p-10">
+        <!-- Header container -->
+        <div class="header__container">
+          <!-- Header -->
+          <h2 class="karla-tp2 text-teal-500 mb-6">Join our community</h2>
+          <div class="header__description">
+            <p class="karla-tp3 text-green-400 mb-2">30-day, hassle-free money back guarantee</p>
+            <!-- Header text -->
+            <p class="karla-tp4-regular text-gray-500">
+              Gain access to our full library of tutorials along with expert code reviews.
+              Perfect for any developers who are serious about honing their skills.
+            </p>
+          </div>
+        </div>
+      </header>
+      <!-- Subscrition Section starts here -->
+      <section class="content flex flex-col sm:flex-row">
+        <!-- Subscription -->
+        <div class="content__subscription bg-teal-500 h-[255px] sm:h-[259px] basis-full p-2 flex items-center justify-center">
+          <div class="info w-[238px] h-[177px] flex flex-col">
+            <div class="price">
+              <!-- Subscrition Header and Price Details -->
+              <div class="price__details">
+                <h3 class="karla-tp3 text-white mb-4">Monthly Subscription</h3>
+                <p class="karla-tp4-regular text-white/60"><span class="karla-tp1 text-white align-middle mr-2">&dollar;29</span> per month</p>
+              </div>
+              <p class="karla-tp4-regular text-white">Full access for less than &dollar;1 a day</p>
+            </div>
+            <!-- Sign up button -->
+            <button type="button" class="bg-green-400 mt-auto p-2 h-12 text-white karla-tp4-bold rounded shadow-xl">Sign Up</button>
+          </div>
+        </div>
+        <!-- Why Us -->
+        <div class="content__why-us bg-teal-400 h-[255px] sm:h-[259px] basis-full p-2 flex items-center justify-center">
+          <div class="why-us w-[238px]">
+            <!-- Why header -->
+            <h3 class="karla-tp3 text-white mb-4">Why Us</h3>
+            <!-- Why list -->
+            <ul class="karla-tp5 text-white/90">
+              <li>Tutorials by industry experts</li>
+              <li>Peer &amp; expert code review</li>
+              <li>Coding exercises</li>
+              <li>Access to our GitHub repos</li>
+              <li>Community forum</li>
+              <li>Flashcard decks</li>
+              <li>New videos every week</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </article>
+    <!-- Article ends here -->
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
